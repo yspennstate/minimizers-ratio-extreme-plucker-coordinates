@@ -1,5 +1,7 @@
 # Minimizers of the ratio of extreme Plücker coordinates on the positive Grassmannian
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24520469](https://doi.org/10.5281/zenodo.24520469) (all versions).
 
 The paper of the same title by Yitzchak Shmalo (`paper/main.tex`, `paper/main.pdf`) and the scripts for its numerical checks.
